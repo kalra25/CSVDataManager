@@ -1,0 +1,12 @@
+# Build
+*.o
+*.exe
+*.app
+Makefile
+build/
+
+# Qt files
+*.pro.user
+*.qmake.stash
+moc_*
+
